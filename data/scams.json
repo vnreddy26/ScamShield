@@ -1,0 +1,161 @@
+[
+  {
+    "type": "Bank Phishing",
+    "message": "Your Chase account is locked. Verify immediately using this link: http://chase-secure-login.com",
+    "indicators": ["urgency", "fake login link", "bank impersonation"],
+    "risk_level": "high",
+    "advice": "Never click banking links from SMS messages.",
+    "source": "FTC Scam Alerts"
+  },
+
+  {
+    "type": "OTP Scam",
+    "message": "Share your OTP with our executive for account verification.",
+    "indicators": ["OTP request", "social engineering", "impersonation"],
+    "risk_level": "high",
+    "advice": "Banks never ask for OTP codes.",
+    "source": "Cybersecurity Reports"
+  },
+
+  {
+    "type": "Job Scam",
+    "message": "You are selected for a remote job. Pay $50 onboarding fee.",
+    "indicators": ["upfront payment", "fake job offer", "urgency"],
+    "risk_level": "medium",
+    "advice": "Legitimate companies never charge onboarding fees.",
+    "source": "Reddit Scam Reports"
+  },
+  {
+    "type": "AI Deepfake Scam",
+    "message": "Hi, it's your CEO. I need you to urgently approve this $25M wire transfer before end of day.",
+    "indicators": [
+      "AI-generated voice/video",
+      "urgency",
+      "executive impersonation",
+      "large money transfer"
+    ],
+    "risk_level": "high",
+    "advice": "Always verify wire transfers through a separate phone call to a known number. Never approve based on video calls alone.",
+    "source": "Visual Capitalist Fraud Report 2026"
+  },
+  {
+    "type": "Digital Arrest Scam",
+    "message": "This is the FBI. You are under criminal investigation. Stay on the line or you will be arrested immediately.",
+    "indicators": [
+      "government impersonation",
+      "fear tactics",
+      "urgency",
+      "fake legal threats",
+      "AI deepfake documents"
+    ],
+    "risk_level": "high",
+    "advice": "Government agencies never call to threaten immediate arrest. Hang up and call the agency directly using their official number.",
+    "source": "MyDataRemoval Scam Report 2026"
+  },
+  {
+    "type": "Pig Butchering / Investment Scam",
+    "message": "I made $10,000 last week using this crypto platform. Let me show you how — I'll even release your first earnings early!",
+    "indicators": [
+      "guaranteed returns",
+      "cryptocurrency",
+      "unsolicited investment advice",
+      "early payout bait",
+      "romance angle"
+    ],
+    "risk_level": "high",
+    "advice": "There is no such thing as a risk-free investment. Never invest based on advice from someone you met online.",
+    "source": "Aura Scam Alerts 2026"
+  },
+  {
+    "type": "Romance / Friends & Family Imposter Scam",
+    "message": "Hey, it's me! I'm in trouble and need $500 in gift cards right now. Please don't tell anyone.",
+    "indicators": [
+      "gift card payment",
+      "family impersonation",
+      "secrecy request",
+      "urgency",
+      "social engineering"
+    ],
+    "risk_level": "high",
+    "advice": "Always call the person directly on their known number to verify. Never send gift cards to anyone claiming to be family.",
+    "source": "FTC Scam Alerts 2025-2026"
+  },
+  {
+    "type": "Fake Job / Employment Scam",
+    "message": "Congratulations! You are selected for a remote role paying $80/hr. Pay $100 for your training kit to get started.",
+    "indicators": [
+      "upfront payment",
+      "unsolicited job offer",
+      "too-good-to-be-true salary",
+      "fake LinkedIn/Indeed posting"
+    ],
+    "risk_level": "medium",
+    "advice": "Legitimate companies never charge fees to get hired. Verify the job posting on the company's official website.",
+    "source": "AARP Fraud Watch Network 2026"
+  },
+  {
+    "type": "QR Code Scam",
+    "message": "Scan this QR code to claim your $500 reward or to pay your parking fee.",
+    "indicators": [
+      "fake QR code",
+      "reward bait",
+      "redirects to phishing site",
+      "public placement"
+    ],
+    "risk_level": "medium",
+    "advice": "Always check the URL after scanning a QR code before entering any information. Use your bank's official app instead.",
+    "source": "MyDataRemoval Scam Report 2026"
+  },
+  {
+    "type": "Deepfake Customer Service Scam",
+    "message": "Hi, this is Amazon support. We detected unusual activity. Please verify your account by providing your OTP.",
+    "indicators": [
+      "AI-generated voice",
+      "OTP request",
+      "brand impersonation",
+      "fake account alert"
+    ],
+    "risk_level": "high",
+    "advice": "Real customer service will never ask for your OTP. Hang up and contact the company through their official website.",
+    "source": "MyDataRemoval Scam Report 2026"
+  },
+  {
+    "type": "Credit Card Interest Rate Scam",
+    "message": "We can lower your credit card interest rate to 0%. Press 1 to speak to a specialist and save thousands today!",
+    "indicators": [
+      "unsolicited call",
+      "too-good-to-be-true offer",
+      "urgency",
+      "upfront fee"
+    ],
+    "risk_level": "medium",
+    "advice": "Hang up immediately. No third party can legitimately lower your interest rate for a fee. Call your bank directly.",
+    "source": "FTC Consumer Advice April 2026"
+  },
+  {
+    "type": "Social Media Scam",
+    "message": "You've been selected as our winner! Click the link and enter your details to claim your prize.",
+    "indicators": [
+      "fake prize",
+      "suspicious link",
+      "personal info request",
+      "social media DM"
+    ],
+    "risk_level": "medium",
+    "advice": "Never click links in unsolicited DMs. Legitimate giveaways don't ask for personal or payment details to claim prizes.",
+    "source": "FTC — $2.1B lost to social media scams in 2025"
+  },
+  {
+    "type": "Scam Recovery Scam",
+    "message": "We help victims of crypto fraud recover their lost funds. Pay a small $200 fee to begin the recovery process.",
+    "indicators": [
+      "targets previous scam victims",
+      "upfront fee",
+      "fake recovery service",
+      "impersonation of legal authority"
+    ],
+    "risk_level": "high",
+    "advice": "No legitimate service charges upfront fees to recover lost funds. This is a second scam targeting already-victimized people.",
+    "source": "AARP Fraud Watch Network 2026"
+  }
+]
